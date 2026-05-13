@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>معرض ركن الاثاث</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader">
+        <div class="loader-content">
+            <i class="fas fa-crown"></i>
+            <h3>ركن الاثاث</h3>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-crown"></i>
+            <span>ركن </span>
+            <span class="logo-light">الاثاث </span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">الرئيسية</a></li>
+            <li><a href="#gallery">المعرض</a></li>
+            <li><a href="#videos">الفيديوهات</a></li>
+            <li><a href="#tags">الوسوم</a></li>
+            <li><a href="#contact">اتصل بنا</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="https://wa.me/201029687964" target="_blank" class="whatsapp-icon">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-bg-texture"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1500">
+            <span class="hero-badge">التميز في التصميم</span>
+            <h1>أثاث <span class="gold-text">يعكس </span> الزوق الراقي</h1>
+            <p>نحوِّل المساحات إلى تحف فنية بأناقة لا مثيل لها. تصاميم حصرية تناسب قصور النخبة والفيلات العصرية.</p>
+            <div class="hero-buttons">
+                <a href="#gallery" class="btn-primary">استكشف المجموعات <i class="fas fa-arrow-left"></i></a>
+                <a href="https://wa.me/201029687964?text=مرحباً%20أريد%20استشارة%20تصميم%20داخلي" target="_blank" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> واتساب
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">15+</span>
+                    <span class="stat-label">سنوات خبرة</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">2,500+</span>
+                    <span class="stat-label">عميل سعيد</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">تصميم حصري</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>مرر للأسفل</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">تشكيلاتنا</span>
+                <h2 class="section-title">ركن <span class="gold-text">الأثاث</span></h2>
+                <p class="section-desc">مجموعة مختارة بعناية من أفخم القطع المصممة خصيصاً لعملائنا</p>
+            </div>
+            
+            <div class="gallery-filters" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="modern">مودرن</button>
+                <button class="filter-btn" data-filter="classic">كلاسيك</button>
+                <button class="filter-btn" data-filter="luxury">فاخر</button>
+                <button class="filter-btn" data-filter="bedroom">غرف نوم</button>
+                <button class="filter-btn" data-filter="living">غرف معيشة</button>
+                <button class="filter-btn" data-filter="dining">غرف طعام</button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- 18 صورة مميزة -->
+                <div class="gallery-item" data-category="classic living luxury" data-aos="fade-up" data-aos-delay="50">
+                    <div class="gallery-image">
+                        <img src="c:\Users\EL-QAYSER PC\Desktop\Full-modern-bedroom-38.jpg" alt="">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-expand"></i>
+                            <span>معاينة سريعة</span>
+                        </div>
+                    </div>
+                    <div class="item-info">
+                        <h4>غرفة نوم مميزه</h4>
+                        <div class="item-tags">
+                            <span class="tag-badge">#كلاسيك</span>
+                            <span class="tag-badge">#ابيض</span>
+                            <span class="tag-badge">#مخمل</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="modern living" data-aos="fade-up" data-aos-delay="100">
+                    <div class="gallery-image">
+                        <img src="c:\Users\EL-QAYSER PC\Desktop\0053ea500c83b9230be7f5ce1f41d298.jpg" alt="">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i><span>معاينة سريعة</span></div>
+                    </div>
+                    <div class="item-info">
+                        <h4>غرفة نوم فاخره</h4>
+                        <div class="item-tags"><span class="tag-badge">#مودرن</span><span class="tag-badge">#بني</span><span class="tag-badge">#عصري</span></div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="luxury bedroom" data-aos="fade-up" data-aos-delay="150">
+                    <div class="gallery-image">
+                        <img src="c:\Users\EL-QAYSER PC\Desktop\1-26.jpg" alt="">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i><span>معاينة سريعة</span></div>
+                    </div>
+                    <div class="item-info">
+                        <h4>غرفة نوم ملوكية</h4>
+                        <div class="item-tags"><span class="tag-badge">#فاخر</span><span class="tag-badge">#نوم</span><span class="tag-badge">#خشب</span></div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classic dining" data-aos="fade-up" data-aos-delay="200">
+                    <div class="gallery-image">
+                        <img src="c:\Users\EL-QAYSER PC\Desktop\cl1yikc3e00c638766591dgd6_IMG_20211029_070751_888.jpg" alt="">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i><span>معاينة سريعة</span></div>
+                    </div>
+                    <div class="item-info">
+                        <h4>غرفة اطفال عصرية</h4>
+                        <div class="item-tags"><span class="tag-badge">#مميز</span><span class="tag-badge">#كلاسيك</span><span class="tag-badge">#جمال</span></div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="modern bedroom" data-aos="fade-up" data-aos-delay="250">
+                    <div class="gallery-image">
+                        <img src="c:\Users\EL-QAYSER PC\Desktop\1948e15fc2ee9deb17e731d7eaba0538.jpg" alt="">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i><span>معاينة سريعة</span></div>
+                    </div>
+                    <div class="item-info">
+                        <h4> نيش يعكس الجمال</h4>
+                        <div class="item-tags"><span class="tag-badge">#مودرن</span><span class="tag-badge">#نيش</span><span class="tag-badge"></span></div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="luxury living" data-aos="fade-up" data-aos-delay="300">
+                    <div class="gallery-image">
+                        <img src="c:\Users\EL-QAYSER PC\Desktop\13343197826.jpg" alt="">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i><span>معاينة سريعة</span></div>
+                    </div>
+                    <div class="item-info">
+                        <h4>سفرة فاخرة</h4>
+                        <div class="item-tags"><span class="tag-badge">#فاخر</span><span class="tag-badge">#</span><span class="tag-badge">#سفرة</span></div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classic living" data-aos="fade-up" data-aos-delay="350">
+                    <div class="gallery-image">
+                        <img src="c:\Users\EL-QAYSER PC\Desktop\9846b1bdbbf4428917661c52c675312c.jpg" alt="">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i><span>معاينة سريعة</span></div>
+                    </div>
+                    <div class="item-info">
+                        <h4>ركنة راقية</h4>
+                        <div class="item-tags"><span class="tag-badge">#كلاسيك</span><span class="tag-badge"></span><span class="tag-badge">#ركنه</span></div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="modern living" data-aos="fade-up" data-aos-delay="400">
+                    <div class="gallery-image">
+                        <img src="c:\Users\EL-QAYSER PC\Desktop\unnamed.jpg" alt="">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i><span>معاينة سريعة</span></div>
+                    </div>
+                    <div class="item-info">
+                        <h4>تربيزة</h4>
+                        <div class="item-tags"><span class="tag-badge">#مودرن</span><span class="tag-badge"></span><span class="tag-badge"></span></div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="luxury bedroom classic" data-aos="fade-up" data-aos-delay="450">
+                    <div class="gallery-image">
+                        <img src="c:\Users\EL-QAYSER PC\Desktop\طاولة-تلفزيون-عرض-280-سم-DE-102-3042023-768x768.jpg" alt="">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i><span>معاينة سريعة</span></div>
+                    </div>
+                    <div class="item-info">
+                        <h4>مكتبة شاشه فاخرة</h4>
+                        <div class="item-tags"><span class="tag-badge">#فاخر</span><span class="tag-badge">مكتبة</span><span class="tag-badge"></span></div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="modern dining" data-aos="fade-up" data-aos-delay="500">
+                    <div class="gallery-image">
+                        <img src="c:\Users\EL-QAYSER PC\Desktop\Image-2022-12-08-at-15.01.05.jpg" alt="">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i><span>معاينة سريعة</span></div>
+                    </div>
+                    <div class="item-info">
+                        <h4>جزامه مميزه</h4>
+                        <div class="item-tags"><span class="tag-badge">#مودرن</span><span class="tag-badge">#جزامه</span><span class="tag-badge"></span></div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classic bedroom" data-aos="fade-up" data-aos-delay="550">
+                    <div class="gallery-image">
+                        <img src="c:\Users\EL-QAYSER PC\Desktop\3dlat.com_09_19_004f_67a0e28bf68716.jpg" alt="">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i><span>معاينة سريعة</span></div>
+                    </div>
+                    <div class="item-info">
+                        <h4> مطبخ عصري ومتمييز</h4>
+                        <div class="item-tags"><span class="tag-badge">#مميز</span><span class="tag-badge">#مطبخ</span><span class="tag-badge">#نوم</span></div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="luxury modern" data-aos="fade-up" data-aos-delay="600">
+                    <div class="gallery-image">
+                        <img src="c:\Users\EL-QAYSER PC\Desktop\09d0acd080c50f9e1a7eec5b10abc75e.jpg" alt="">
+                        <div class="gallery-overlay"><i class="fas fa-expand"></i><span>معاينة سريعة</span></div>
+                    </div>
+                    <div class="item-info">
+                        <h4>مرايا للاناقه والتميز</h4>
+                        <div class="item-tags"><span class="tag-badge">#فاخر</span><span class="tag-badge">#مودرن</span><span class="tag-badge">مرايا</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== VIDEOS SECTION ========== -->
+    <section id="videos" class="videos-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">جولات تفاعلية</span>
+                <h2 class="section-title">فيديوهات <span class="gold-text">المعرض</span></h2>
+                <p class="section-desc">شاهد القطع الفاخرة في فيديوهات حصرية تظهر التفاصيل الدقيقة</p>
+            </div>
+            <div class="videos-grid">
+                <div class="video-card" data-aos="flip-right" data-aos-delay="100">
+                    <div class="video-wrapper">
+                        <video controls poster="">
+                            <source src="c:\Users\EL-QAYSER PC\Desktop\Download (1).mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3>تميز ورقي</h3>
+                    <p>اكتشف أحدث المجموعات الملكية</p>
+                </div>
+                <div class="video-card" data-aos="flip-right" data-aos-delay="200">
+                    <div class="video-wrapper">
+                        <video controls poster="">
+                            <source src="c:\Users\EL-QAYSER PC\Desktop\Download (6).mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3>كنبة كلاسيك  - تفاصيل الحرفية</h3>
+                    <p>شاهد </p>
+                </div>
+                <div class="video-card" data-aos="flip-right" data-aos-delay="300">
+                    <div class="video-wrapper">
+                        <video controls poster="">
+                            <source src="Download (8).mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3>مكتبة شاشة</h3>
+                    <p>نصائح لاختيار الأثاث المناسب لقصر أحلامك</p>
+                </div>
+                <div class="video-card" data-aos="flip-right" data-aos-delay="400">
+                    <div class="video-wrapper">
+                        <video controls poster="">
+                            <source src="c:\Users\EL-QAYSER PC\Desktop\Download.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3>مطبخ اكريلك</h3>
+                    <p>أحدث صيحات الموضة في عالم الأثاث العصري</p>
+                </div>
+                <div class="video-card" data-aos="flip-right" data-aos-delay="500">
+                    <div class="video-wrapper">
+                        <video controls poster="">
+                            <source src="c:\Users\EL-QAYSER PC\Desktop\Download (3).mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3>كيف تختار الألوان المناسبة؟</h3>
+                    <p>نصائح من مصممي الديكور الداخلي</p>
+                </div>
+                <div class="video-card" data-aos="flip-right" data-aos-delay="600">
+                    <div class="video-wrapper">
+                        <video controls poster="">
+                            <source src="c:\Users\EL-QAYSER PC\Desktop\Download (4).mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <h3>تصميم  ملكي </h3>
+                    <p>إحدى أفخم مشاريعنا </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper" data-aos="zoom-in" data-aos-duration="1000">
+                <div class="contact-info">
+                    <i class="fas fa-crown"></i>
+                    <h3>فريق <span class="gold-text">الخدمة الملكية</span></h3>
+                    <p>نحن هنا لمساعدتك في اختيار الأثاث المثالي لمنزلك أو قصرك</p>
+                    <div class="contact-details">
+                        <div><i class="fas fa-phone-alt"></i> 01029687964 </div>
+                       
+                        <div><i class="fas fa-map-marker-alt"></i> الفيوم |</div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="https://wa.me/201029687964" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h4>اتصل بنا</h4>
+                    <input type="text" placeholder="الاسم الكامل">
+                    <input type="email" placeholder="البريد الإلكتروني">
+                    <textarea placeholder="رسالتك..."></textarea>
+                    <a href="https://wa.me/201029687964?text=مرحباً%20أريد%20استشارة" class="btn-primary" style="text-align:center;display:inline-block;width:100%;">إرسال عبر واتساب</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-crown"></i>
+                <span> ركن الاثاث الملكي</span>
+            </div>
+            <p>نحول الأحلام إلى واقع بأفخم التصاميم العالمية</p>
+            <div class="footer-bottom">
+                <p>© 2026| تصميم احترافي لمعرض ركن الأثاث الفاخر</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="sc.js"></script>
+</body>
+</html>
